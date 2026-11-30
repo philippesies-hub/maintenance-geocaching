@@ -1,0 +1,14 @@
+{
+  "name": "Maintenance Géocaching",
+  "short_name": "Maintenance",
+  "description": "Suivi mobile des maintenances de 55 geocaches en 3 journées",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f5",
+  "theme_color": "#246b52",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
